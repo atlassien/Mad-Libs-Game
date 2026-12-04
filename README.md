@@ -1,135 +1,26 @@
-# Mad-Libs-Game
-📖 Mad Libs Game using Gradio
+# Mad Libs Game
 
-This is a simple interactive Mad Libs Game built using Python and Gradio.
-Users can fill in text fields and generate fun stories instantly through a web interface.
+A small interactive Mad Libs game built with Python and Gradio. It includes
+two templates: A Memorable Day and Ambitions.
 
-🚀 Features
+## Run locally
 
-📝 Two interactive story generators:
+    python -m venv .venv
+    .\.venv\Scripts\Activate.ps1
+    python -m pip install -r requirements.txt
+    python app.py
 
-A Memorable Day
+Open the local Gradio URL printed in the terminal.
 
-Ambitions
+Run the tests with:
 
-🎨 Clean tab-based interface
+    python -m pytest
 
-⚡ Instant story generation
+## Project structure
 
-🌐 Runs locally in the browser
+- app.py builds the Gradio interface.
+- stories.py contains testable story-generation functions.
+- tests/ contains input-validation and output tests.
 
-🛠️ Technologies Used
-
-Python 3.x
-
-Gradio
-
-📂 Project Structure
-madlibs-gradio/
-│
-├── app.py        # Main Python application
-└── README.md     # Project documentation
-
-🔧 Installation & Setup
-1️⃣ Install Python
-
-Make sure Python 3.7+ is installed on your system.
-
-Check version:
-
-python --version
-
-2️⃣ Install Required Library
-
-Install Gradio using pip:
-
-pip install gradio
-
-3️⃣ Run the Application
-
-Save your code as app.py, then run:
-
-python app.py
-
-
-After running, you will see a local URL like:
-
-Running on local URL:  http://127.0.0.1:7860
-
-
-Open it in your browser to use the app.
-
-📜 How It Works
-🔹 Tab 1: A Memorable Day
-
-Users enter:
-
-Name
-
-Song
-
-Location
-
-Friend’s Name
-
-Drink
-
-Snack
-
-The app generates a fun memory story.
-
-🔹 Tab 2: Ambitions
-
-Users enter:
-
-Company
-
-Problem
-
-App
-
-Activity
-
-Challenge
-
-The app generates a startup-themed story.
-
-🧠 Example Output
-
-Input:
-
-Name: Rahul
-
-Song: Bollywood
-
-Location: Goa
-
-Drink: Coke
-
-Snack: Chips
-
-Generated Story:
-
-One day, me and my friend Rahul decided to sing a Bollywood song in Goa...
-
-🌟 Future Improvements
-
-Add more story templates
-
-Add styling with themes
-
-Add image generation
-
-Deploy online using Hugging Face Spaces
-
-📌 Author
-
-Developed as a beginner-friendly Gradio project to practice:
-
-Functions
-
-User inputs
-
-Event handling
-
-Web app deploymen
+This is a beginner-friendly project focused on functions, user input, and a
+small web interface. It does not use external story text or generated assets.
